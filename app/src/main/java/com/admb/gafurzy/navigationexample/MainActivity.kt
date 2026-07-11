@@ -1,4 +1,4 @@
-package com.dinkes.heri.navigationexample
+package com.admb.gafurzy.navigationexample
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge

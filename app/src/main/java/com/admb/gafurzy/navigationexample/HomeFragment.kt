@@ -1,4 +1,4 @@
-package com.dinkes.heri.navigationexample
+package com.admb.gafurzy.navigationexample
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment
@@ -7,7 +7,7 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.navigation.Navigation
 import androidx.navigation.findNavController
-import com.dinkes.heri.navigationexample.databinding.FragmentHomeBinding
+import com.admb.gafurzy.navigationexample.databinding.FragmentHomeBinding
 
 class HomeFragment : Fragment() {
     private var _binding: FragmentHomeBinding? = null

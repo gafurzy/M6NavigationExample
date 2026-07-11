@@ -1,4 +1,4 @@
-package com.dinkes.heri.navigationexample
+package com.admb.gafurzy.navigationexample
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.dinkes.heri.navigationexample", appContext.packageName)
+        assertEquals("com.admb.gafurzy.navigationexample", appContext.packageName)
     }
 }

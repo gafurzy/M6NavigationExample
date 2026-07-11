@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.dinkes.heri.navigationexample"
+    namespace = "com.admb.gafurzy.navigationexample"
     compileSdk = 36
 
     buildFeatures {
@@ -13,7 +13,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.dinkes.heri.navigationexample"
+        applicationId = "com.admb.gafurzy.navigationexample"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

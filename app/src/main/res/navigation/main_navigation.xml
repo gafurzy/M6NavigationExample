@@ -7,7 +7,7 @@
     <fragment
         android:id="@+id/homeFragment"
 
-        android:name="com.dinkes.heri.navigationexample.HomeFragment"
+        android:name="com.admb.gafurzy.navigationexample.HomeFragment"
         android:label="fragment_home"
         tools:layout="@layout/fragment_home" >
         <action
@@ -27,7 +27,7 @@
     <fragment
         android:id="@+id/categoryFragment"
 
-        android:name="com.dinkes.heri.navigationexample.CategoryFragment"
+        android:name="com.admb.gafurzy.navigationexample.CategoryFragment"
         android:label="fragment_category"
         tools:layout="@layout/fragment_category" >
         <action
@@ -40,12 +40,12 @@
     <activity
         android:id="@+id/profileActivity"
 
-        android:name="com.dinkes.heri.navigationexample.ProfileActivity"
+        android:name="com.admb.gafurzy.navigationexample.ProfileActivity"
         android:label="activity_profile"
         tools:layout="@layout/activity_profile" />
     <fragment
         android:id="@+id/detailCategoryFragment"
-        android:name="com.dinkes.heri.navigationexample.DetailCategoryFragment"
+        android:name="com.admb.gafurzy.navigationexample.DetailCategoryFragment"
         android:label="fragment_detail_category"
         tools:layout="@layout/fragment_detail_category" >
         <argument

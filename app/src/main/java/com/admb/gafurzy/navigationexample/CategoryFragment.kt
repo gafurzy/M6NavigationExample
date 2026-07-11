@@ -1,4 +1,4 @@
-package com.dinkes.heri.navigationexample
+package com.admb.gafurzy.navigationexample
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment
@@ -6,7 +6,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.navigation.findNavController
-import com.dinkes.heri.navigationexample.databinding.FragmentCategoryBinding
+import com.admb.gafurzy.navigationexample.databinding.FragmentCategoryBinding
 
 class CategoryFragment : Fragment() {
     private var _binding: FragmentCategoryBinding? = null
